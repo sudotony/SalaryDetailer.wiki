@@ -9,6 +9,7 @@ Intentionally separating the Salary.cs class with all it's calculations means th
 The rules for Medicare Levy, Budget Repair Levy and Income Tax rules can be easily updated by editing the respective files under RulesFiles. These files are comma separated values (csv) and have the following basic format.
 
 Lower threshold, Upper threshold, Mathematical Expression
+
 e.g. 37001,87000,3572+(TI-37000)*0.325
 
 Both lower and upper thresholds can be 0, it is assumed that it only occurs for the first lower threshold and the last upper threshold. 0 for the upper threshold indicates "and over".
